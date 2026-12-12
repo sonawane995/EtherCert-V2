@@ -177,3 +177,33 @@ The project has been demonstrated on a local blockchain and is not intended for 
 ---
 
 ### EtherCert V2 — Blockchain-Based Certificate Verification
+
+## Project Screenshots
+
+### 1. Homepage
+
+![Homepage](screenshots/homepage.jpg)
+
+### 2. Admin Dashboard
+
+![Admin Dashboard](screenshots/admin-dashboard.jpg)
+
+### 3. Certificate Issuance
+
+![Issue Certificate](screenshots/issue-certificate.jpg)
+
+### 4. Certificate Verification
+
+![Verification](screenshots/verification.jpg)
+
+### 5. Certificate Revocation
+
+![Revoke Certificate](screenshots/revoke-certificate.jpg)
+
+### 6. QR Code Generation
+
+![QR Code](screenshots/qr-code.jpg)
+
+### 7. PDF Certificate Record
+
+![Certificate PDF](screenshots/certificate-pdf.jpg)
