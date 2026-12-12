@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>EtherCert | Blockchain Certificate System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>EtherCert</h1>
+
+        <p>Blockchain-Based Certificate Verification System</p>
+
+        <nav>
+
+            <button onclick="showSection('verification')">
+                Verify Certificate
+            </button>
+
+            <button onclick="showSection('admin')">
+                Admin Dashboard
+            </button>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Certificate Verification -->
+
+        <section id="verification">
+
+            <h2>Verify Your Academic Certificate</h2>
+
+            <p>
+                Secure, Transparent and Blockchain-Based Verification
+            </p>
+
+            <div class="container">
+
+                <h3>Certificate Verification</h3>
+
+                <input
+                    type="text"
+                    id="certificateID"
+                    placeholder="Enter Certificate ID"
+                >
+
+                <button onclick="verifyCertificate()">
+                    Verify Certificate
+                </button>
+
+                <div id="result" aria-live="polite"></div>
+
+                <!-- QR Code and PDF Download -->
+
+                <div id="certificateActions" hidden>
+
+                    <div id="qrcode"></div>
+
+                    <button onclick="generateQR()">
+                        Generate QR Code
+                    </button>
+
+                    <button onclick="downloadCertificate()">
+                        Download Certificate PDF
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Admin Dashboard -->
+
+        <section id="admin" hidden>
+
+            <h2>Admin Dashboard</h2>
+
+            <p>Manage Blockchain Certificates</p>
+
+            <!-- Admin Connection -->
+
+            <div class="container">
+
+                <h3>Admin Connection</h3>
+
+                <button onclick="connectAdmin()">
+                    Connect Admin
+                </button>
+
+                <p id="adminStatus">
+                    Admin Not Connected
+                </p>
+
+            </div>
+
+            <!-- Issue New Certificate -->
+
+            <div class="container">
+
+                <h3>Issue New Certificate</h3>
+
+                <input
+                    type="text"
+                    id="newCertificateID"
+                    placeholder="Certificate ID"
+                >
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Student Name"
+                >
+
+                <input
+                    type="text"
+                    id="courseName"
+                    placeholder="Course Name"
+                >
+
+                <button onclick="issueCertificate()">
+                    Issue Certificate
+                </button>
+
+                <div id="issueResult" aria-live="polite"></div>
+
+            </div>
+
+            <!-- Revoke Certificate -->
+
+            <div class="container">
+
+                <h3 style="color: #ff6b6b;">
+                    Revoke Certificate
+                </h3>
+
+                <input
+                    type="text"
+                    id="revokeID"
+                    placeholder="Enter Certificate ID"
+                >
+
+                <button
+                    onclick="revokeCertificate()"
+                    style="background-color: #dc2626;"
+                >
+                    Revoke Certificate
+                </button>
+
+                <p>
+                    Permanently revoke a blockchain certificate.
+                </p>
+
+                <div id="revokeResult" aria-live="polite"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>Ethereum Field Project | EtherCert V2</p>
+
+        <p>Developed by Tanishq Sonawane</p>
+
+        <p>Powered by Ethereum Blockchain</p>
+
+    </footer>
+
+    <!-- Ethers.js Library -->
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.5/dist/ethers.umd.min.js"></script>
+
+    <!-- QR Code Library -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <!-- PDF Library -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- Main JavaScript -->
+
+    <script src="script.js"></script>
+
+    <!-- Navigation -->
+
+    <script>
+
+        function showSection(sectionID) {
+
+            document.getElementById("verification").hidden =
+                sectionID !== "verification";
+
+            document.getElementById("admin").hidden =
+                sectionID !== "admin";
+
+        }
+
+    </script>
+
+</body>
+
+</html>
