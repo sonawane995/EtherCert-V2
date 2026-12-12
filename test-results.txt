@@ -1,0 +1,12 @@
+=== EtherCert V2 Testing ===
+Test contract deployed:
+0xFD68bFfF018024F4Ee48D06Aa4C8afe14A937714
+PASS: Certificate Issuance
+PASS: Duplicate Certificate Prevention
+PASS: Unauthorized Revocation Blocked
+PASS: Certificate Verification
+PASS: Authorized Revocation
+PASS: Invalid Certificate Detection
+============================
+ALL 6 TESTS PASSED
+============================
