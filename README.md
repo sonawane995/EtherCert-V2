@@ -494,4 +494,45 @@ security and privacy reviews.
 
 Blockchain-Based Academic Certificate Verification System
 
-Developed for Academic and Educational Purposes.
+## Portable Installation Testing
+
+Test Date: 13 December 2026
+
+- Dependency Installation: Passed
+- Portable Launcher: Passed
+- Smart Contract Deployment: Passed
+- Admin Connection: Passed
+- Certificate Issuance (PORT001): Passed
+- Certificate Verification: Passed
+- Mobile QR Code Scanning: Passed
+- Certificate PDF Download: Passed
+- Certificate Revocation: Passed
+- Revoked Certificate Verification: Passed
+- Original Database Recovery: Passed
+
+## Security Audit and Limitations
+
+The npm dependency audit reported 40 vulnerabilities:
+
+- Critical: 6
+- High: 23
+- Moderate: 9
+- Low: 2
+
+These dependency vulnerabilities remain unresolved.
+
+Forced dependency updates were avoided because
+they could introduce breaking changes.
+
+Additional limitations:
+
+- Local Ganache blockchain only.
+- Public deterministic test accounts.
+- No real cryptocurrency or student data.
+- QR codes contain certificate IDs, not live
+  blockchain verification links.
+- Full security audit has not been completed.
+- Not suitable for production deployment.
+
+EtherCert V2 is intended exclusively for academic
+demonstration and educational purposes.Developed for Academic and Educational Purposes.
