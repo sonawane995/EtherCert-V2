@@ -1,0 +1,10 @@
+node_modules/
+gan/
+ganache-data/
+EtherCert-Ganache-Data/
+EtherCert-Restore-Test/
+.env
+.env.*
+*.zip
+*.pem
+*.key
