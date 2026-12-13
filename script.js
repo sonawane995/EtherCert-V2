@@ -331,18 +331,25 @@ async function generateQR() {
         const qr = document.getElementById("qrcode");
 
         qr.innerHTML = "";
+        qr.style.backgroundColor = "#ffffff";
+        qr.style.padding = "24px";
+        qr.style.width = "fit-content";
+        qr.style.margin = "20px auto";
 
         new QRCode(qr, {
             text:
-                "EtherCert Demo Record\n" +
-                "Certificate ID: " + verifiedCertificate.id + "\n" +
-                "Contract: " + contractAddress,
-            width: 200,
-            height: 200
+                "EtherCert V2 Demo\n" +
+                "Certificate ID: " + verifiedCertificate.id,
+            width: 300,
+            height: 300,
+            colorDark: "#000000",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.M
         });
 
     } catch (error) {
-        alert("Unable to check certificate status.");
+        console.error(error);
+        alert("Unable to generate QR Code.");
     }
 }
 
@@ -450,3 +457,4 @@ async function downloadCertificate() {
 
     doc.save("EtherCert-" + record.id + ".pdf");
 }
+
